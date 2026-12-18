@@ -2,10 +2,16 @@
   "latest": {
     "title": "What a year of AI audits taught us",
     "subject": "What a year of AI audits taught us",
-    "sent": "2026-12-17",
-    "url": "https://eepurl.com/4ZfNpBz0Er"
+    "sent": "2026-12-18",
+    "url": "https://eepurl.com/kIMuAIWGEn"
   },
   "editions": [
+    {
+      "title": "What a year of AI audits taught us",
+      "subject": "What a year of AI audits taught us",
+      "sent": "2026-12-18",
+      "url": "https://eepurl.com/kIMuAIWGEn"
+    },
     {
       "title": "What a year of AI audits taught us",
       "subject": "What a year of AI audits taught us",
@@ -59,12 +65,6 @@
       "subject": "AI Pulse: From scattered assistants to focused builds",
       "sent": "2026-11-13",
       "url": "https://eepurl.com/AuaX47wLkY"
-    },
-    {
-      "title": "What AI is making possible",
-      "subject": "AI Pulse: What AI is making possible",
-      "sent": "2026-11-06",
-      "url": "https://eepurl.com/qkSq_J-s0x"
     }
   ]
 }
